@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  touch-action: none;
+  user-select: none;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0d0d1a, #05050a);
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+#app {
+  width: 100%;
+  max-width: 420px;
+  padding: 12px;
+  text-align: center;
+}
+
+h1 {
+  margin: 10px 0;
+}
+
+#score {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* BOARD */
+#board {
+  width: 90vw;
+  max-width: 360px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 6px;
+  padding: 8px;
+  background: #111;
+  border-radius: 16px;
+}
+
+.cell {
+  background: #1c1c1c;
+  border-radius: 6px;
+}
+
+.cell.filled {
+  background: linear-gradient(145deg, #5fd3ff, #3aaed8);
+}
+
+/* TRAY */
+#tray {
+  margin-top: 25px;
+  padding: 16px;
+  background: #0f0f1a;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.tray-block {
+  display: grid;
+  gap: 4px;
+}
+
+.tray-cell {
+  width: 26px;
+  height: 26px;
+  background: linear-gradient(145deg, #ff77d4, #ff4fb3);
+  border-radius: 6px;
+}
+
+.dragging {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: scale(1.1);
+  opacity: 0.95;
+}
+
+.cell.preview {
+  background: rgba(95, 211, 255, 0.4);
+}
+
+.hidden {
+  display: none;
+}
+
+#gameOver {
+  margin-top: 20px;
+}
