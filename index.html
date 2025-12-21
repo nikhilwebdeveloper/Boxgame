@@ -1,24 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
   <title>Block Puzzle</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
   <div id="app">
-    <h1>Block Puzzle</h1>
-    <div id="score">Score: 0</div>
+
+    <div class="top-bar">
+      <div>
+        <div id="score">Score: 0</div>
+        <div id="bestScore">Best: 0</div>
+      </div>
+
+      <button id="settingsBtn">⚙️</button>
+    </div>
+
+    <div id="comboText"></div>
 
     <div id="board"></div>
-
     <div id="tray"></div>
 
-    <div id="gameOver" class="hidden">
-      <h2>Game Over</h2>
-      <button onclick="restartGame()">Restart</button>
+    <!-- SETTINGS PANEL -->
+    <div id="settingsPanel" class="hidden">
+      <div class="settings-box">
+        <h3>Settings</h3>
+
+        <button id="musicToggle">🎵 Music: ON</button>
+        <button id="soundToggle">🔊 Sound: ON</button>
+
+        <button id="closeSettings">Close</button>
+      </div>
     </div>
+
+    <!-- GAME OVER -->
+    <div id="gameOver" class="hidden">
+      <div class="gameover-box">
+        <h2>Game Over</h2>
+        <button onclick="restartGame()">Restart</button>
+      </div>
+    </div>
+
   </div>
 
   <script src="script.js"></script>
